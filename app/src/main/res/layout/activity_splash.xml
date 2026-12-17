@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".splash"
+    android:layout_gravity="center"
+    android:background="@color/splashback"
+    android:scaleType="fitCenter"
+    >
+
+    <ImageView
+        android:id="@+id/image1"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:layout_gravity="top"
+        android:background="@drawable/logo1"
+        android:animateLayoutChanges="true"
+        android:layout_margin="57dp"
+        android:scaleType="fitCenter"
+        />
+
+    <ImageView
+        android:id="@+id/image2"
+        android:layout_width="250dp"
+        android:layout_height="100dp"
+        android:layout_gravity="bottom"
+        android:layout_marginLeft="-330dp"
+        android:layout_marginBottom="100dp"
+        android:animateLayoutChanges="true"
+        android:background="@drawable/name1"
+        android:scaleType="fitCenter"
+        />
+
+</LinearLayout>

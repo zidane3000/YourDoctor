@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">YourDoctor</string>
+
+    <string name="locate">Afficher ma position approximative</string>
+    <string name="no_location">Localisation indisponible. Les cabinets restent visibles.</string>
+    <string name="missing_key">Configurez MAPS_API_KEY dans local.properties pour afficher la carte.</string>
+</resources>
