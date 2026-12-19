@@ -3,13 +3,16 @@
     <color name="purple_200">#FFBB86FC</color>
     <color name="purple_500">#ffb300</color>
     <color name="purple_700">#FFC107</color>
-    <color name="backgroundcolor">#dcd6ca</color> //dcd6ca ou bien fcfcfc
+    <color name="backgroundcolor">#dcd6ca</color>
     <color name="teal_200">#FF03DAC5</color>
     <color name="teal_700">#FF018786</color>
     <color name="black">#FF000000</color>
-    <color name="lightgray">#ededed</color>
+    <color name="specialty_surface">#FFFFFF</color>
     <color name="splashback">#dcd6ca</color>
     <color name="green">#b6c367</color>
 
     <color name="white">#FFFFFFFF</color>
+    <color name="specialty_ink">#172B38</color>
+    <color name="specialty_focus">#005A60</color>
+    <color name="specialty_ripple">#22005A60</color>
 </resources>

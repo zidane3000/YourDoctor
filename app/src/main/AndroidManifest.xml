@@ -30,7 +30,10 @@
         <activity android:name=".generaliste" />
         <activity android:name=".cardio" />
         <activity android:name=".dentiste" />
-        <activity android:name=".MainActivity" android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Home.Specialties" />
         <activity
             android:name=".splash" android:exported="true"
             android:theme="@style/SplashTheme">

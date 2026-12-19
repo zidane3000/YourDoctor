@@ -1,0 +1,7 @@
+<resources>
+    <color name="backgroundcolor">#11222C</color>
+    <color name="specialty_surface">#203743</color>
+    <color name="specialty_ink">#F5F9FC</color>
+    <color name="specialty_focus">#6FE1D6</color>
+    <color name="specialty_ripple">#336FE1D6</color>
+</resources>

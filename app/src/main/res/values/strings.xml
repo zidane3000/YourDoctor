@@ -4,4 +4,22 @@
     <string name="locate">Afficher ma position approximative</string>
     <string name="no_location">Localisation indisponible. Les cabinets restent visibles.</string>
     <string name="missing_key">Configurez MAPS_API_KEY dans local.properties pour afficher la carte.</string>
+    <string name="specialty_prompt">Choisissez une spécialité pour afficher la carte de Meknès.</string>
+    <string name="specialty_dentiste">Dentiste</string>
+    <string name="specialty_cardio">Cardiologue</string>
+    <string name="specialty_generaliste">Médecin généraliste</string>
+    <string name="specialty_gastrologue">Gastro-entérologue</string>
+    <string name="specialty_gynecologue">Gynécologue</string>
+    <string name="specialty_radiologue">Radiologue</string>
+    <string name="specialty_dermatologue">Dermatologue et vénérologue</string>
+    <string name="specialty_neurologue">Neurologue</string>
+    <string name="specialty_pediatre">Pédiatre</string>
+    <string name="specialty_allergologue">Allergologue</string>
+    <string name="specialty_psychiatre">Psychiatre</string>
+    <string name="specialty_orl">ORL</string>
+    <string name="specialty_ophtal">Ophtalmologue</string>
+    <string name="specialty_veterinaire">Vétérinaire</string>
+    <string name="specialty_rhumatologue">Rhumatologue</string>
+    <string name="specialty_chirurgien">Chirurgien</string>
+    <string name="specialty_pneumologue">Pneumologue</string>
 </resources>

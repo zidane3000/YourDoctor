@@ -1,0 +1,29 @@
+<resources>
+    <style name="Theme.Home.Specialties" parent="Theme.Home">
+        <item name="android:windowBackground">@color/backgroundcolor</item>
+    </style>
+
+    <style name="SpecialtyButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">64dp</item>
+        <item name="android:gravity">start|center_vertical</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textColor">@color/specialty_ink</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="backgroundTint">@color/specialty_surface</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="strokeWidth">3dp</item>
+        <item name="strokeColor">@color/specialty_stroke</item>
+        <item name="rippleColor">@color/specialty_ripple</item>
+        <item name="iconSize">36dp</item>
+        <item name="iconPadding">12dp</item>
+        <item name="iconTint">@null</item>
+    </style>
+</resources>
